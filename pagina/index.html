@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Steve RD | Excursiones & Transporte Extremo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .marker-font { font-family: 'Permanent Marker', cursive; }
+        
+        /* Efecto de fondo dinámico */
+        .hero-adventure {
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), 
+                        url('https://images.unsplash.com/photo-1533560271118-244227ec23c9?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .category-filter {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .category-filter:hover {
+            background: #f97316;
+            transform: translateY(-5px) scale(1.05);
+            border-color: #fb923c;
+        }
+
+        .tour-card {
+            background: #1e293b;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s ease;
+        }
+        .tour-card:hover {
+            transform: translateY(-12px);
+            border-color: #f97316;
+            box-shadow: 0 20px 50px rgba(249, 115, 22, 0.2);
+        }
+
+        .price-tag {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+        }
+
+        /* Animación de entrada */
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-slate-950/90 backdrop-blur-lg border-b border-orange-500/30 px-6 py-4 flex justify-between items-center shadow-2xl">
+        <div class="flex items-center space-x-2">
+            <span class="marker-font text-2xl md:text-3xl text-white uppercase tracking-tighter">ERICK STEVE <span class="text-orange-500 italic">RD</span></span>
+        </div>
+        <div class="hidden lg:flex space-x-8 font-black uppercase text-[10px] tracking-[0.2em] text-gray-300">
+            <a href="#inicio" class="hover:text-orange-500 transition">Inicio</a>
+            <a href="#aventuras" class="hover:text-orange-500 transition">Aventuras</a>
+            <a href="#transporte" class="hover:text-orange-500 transition">Transporte VIP</a>
+            <a href="#contacto" class="hover:text-orange-500 transition">Contacto</a>
+        </div>
+        <a href="https://wa.me/18093526177" class="bg-orange-600 text-white px-6 py-3 rounded-xl font-black text-[10px] uppercase tracking-widest hover:bg-orange-700 transition-all shadow-lg shadow-orange-900/40">Reservar Ahora</a>
+    </nav>
+
+    <header id="inicio" class="hero-adventure h-[70vh] flex items-center justify-center text-center px-6">
+        <div class="max-w-4xl pt-20">
+            <span class="bg-orange-600 text-white px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest mb-6 inline-block">República Dominicana</span>
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-none uppercase italic">Aventuras al <span class="text-orange-500">Límite</span></h1>
+            <p class="text-lg md:text-2xl font-medium text-gray-300 max-w-2xl mx-auto">Excursiones exclusivas, transporte privado y la mejor adrenalina de Punta Cana.</p>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto -mt-20 relative z-10 px-6 mb-24">
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+            <div class="category-filter p-6 rounded-2xl shadow-2xl text-center cursor-pointer group">
+                <i class="fas fa-bug text-3xl text-orange-500 mb-3 group-hover:text-white"></i>
+                <p class="font-black uppercase text-[10px] tracking-widest">Buggies & ATV</p>
+            </div>
+            <div class="category-filter p-6 rounded-2xl shadow-2xl text-center cursor-pointer group">
+                <i class="fas fa-anchor text-3xl text-cyan-500 mb-3 group-hover:text-white"></i>
+                <p class="font-black uppercase text-[10px] tracking-widest">Catamarán VIP</p>
+            </div>
+            <div class="category-filter p-6 rounded-2xl shadow-2xl text-center cursor-pointer group">
+                <i class="fas fa-shuttle-van text-3xl text-yellow-500 mb-3 group-hover:text-white"></i>
+                <p class="font-black uppercase text-[10px] tracking-widest">Traslados</p>
+            </div>
+            <div class="category-filter p-6 rounded-2xl shadow-2xl text-center cursor-pointer group">
+                <i class="fas fa-horse text-3xl text-green-500 mb-3 group-hover:text-white"></i>
+                <p class="font-black uppercase text-[10px] tracking-widest">Cabalgatas</p>
+            </div>
+            <div class="category-filter p-6 rounded-2xl shadow-2xl text-center cursor-pointer group hidden lg:block">
+                <i class="fas fa-parachute-box text-3xl text-red-500 mb-3 group-hover:text-white"></i>
+                <p class="font-black uppercase text-[10px] tracking-widest">Zipline</p>
+            </div>
+        </div>
+    </section>
+
+    <main id="aventuras" class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16 border-l-4 border-orange-500 pl-6">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-black uppercase italic leading-none">Explora las <span class="text-orange-500">Excursiones</span></h2>
+                <p class="text-gray-500 font-bold uppercase tracking-widest text-xs mt-2">Vive momentos inolvidables en el paraíso</p>
+            </div>
+            <div class="mt-4 md:mt-0">
+                <select class="bg-slate-800 text-white font-bold py-2 px-4 rounded-lg outline-none border border-white/10 text-xs">
+                    <option>Ordenar por: Popularidad</option>
+                    <option>Precio: Menor a Mayor</option>
+                    <option>Precio: Mayor a Menor</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="tour-card rounded-3xl overflow-hidden reveal">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=800" class="w-full h-full object-cover transform transition-transform duration-700 hover:scale-110" alt="Isla Saona">
+                    <span class="absolute top-4 left-4 bg-orange-600 text-white px-3 py-1 rounded-md text-[10px] font-black uppercase">Más Vendido</span>
+                    <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-slate-900 to-transparent">
+                        <span class="text-white font-bold text-xs italic uppercase"><i class="fas fa-clock mr-2"></i> 8 Horas aprox.</span>
+                    </div>
+                </div>
+                <div class="p-8">
+                    <div class="flex text-yellow-400 text-[10px] mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span class="ml-2 text-gray-400">(150+ reviews)</span>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase leading-none tracking-tighter">Isla Saona & Piscina Natural VIP</h3>
+                    <p class="text-gray-400 text-sm mb-8 leading-relaxed">Paseo en lancha rápida, catamarán con fiesta, almuerzo en la playa y snorkel.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-white/5 pt-6">
+                        <div>
+                            <span class="text-gray-500 text-[10px] font-black uppercase block leading-none">Desde</span>
+                            <span class="text-3xl font-black text-orange-500 leading-none">$85 USD</span>
+                        </div>
+                        <a href="https://wa.me/18093526177" class="bg-white text-black px-6 py-3 rounded-xl font-black text-xs uppercase tracking-tighter hover:bg-orange-500 hover:text-white transition">Detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card rounded-3xl overflow-hidden reveal">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1531707565851-93c683792f3b?q=80&w=800" class="w-full h-full object-cover transform transition-transform duration-700 hover:scale-110" alt="Buggies">
+                    <span class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 rounded-md text-[10px] font-black uppercase">Adrenalina</span>
+                </div>
+                <div class="p-8">
+                    <div class="flex text-yellow-400 text-[10px] mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span class="ml-2 text-gray-400">(80+ reviews)</span>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase leading-none tracking-tighter">Buggies Extremos Ruta Macao</h3>
+                    <p class="text-gray-400 text-sm mb-8 leading-relaxed">Conduce por el barro, visita el cenote natural y termina en la Playa Macao.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-white/5 pt-6">
+                        <div>
+                            <span class="text-gray-500 text-[10px] font-black uppercase block leading-none">Desde</span>
+                            <span class="text-3xl font-black text-orange-500 leading-none">$65 USD</span>
+                        </div>
+                        <a href="https://wa.me/18093526177" class="bg-white text-black px-6 py-3 rounded-xl font-black text-xs uppercase tracking-tighter hover:bg-orange-500 hover:text-white transition">Detalles</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-card rounded-3xl overflow-hidden reveal">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?q=80&w=800" class="w-full h-full object-cover transform transition-transform duration-700 hover:scale-110" alt="Ballenas">
+                    <span class="absolute top-4 left-4 bg-cyan-600 text-white px-3 py-1 rounded-md text-[10px] font-black uppercase">Exclusivo</span>
+                </div>
+                <div class="p-8">
+                    <div class="flex text-yellow-400 text-[10px] mb-3">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <span class="ml-2 text-gray-400">(40+ reviews)</span>
+                    </div>
+                    <h3 class="text-2xl font-black mb-4 uppercase leading-none tracking-tighter">Avistamiento Ballenas Jorobadas</h3>
+                    <p class="text-gray-400 text-sm mb-8 leading-relaxed">Un espectáculo natural único en la Bahía de Samaná. Disponible solo Enero-Marzo.</p>
+                    
+                    <div class="flex items-center justify-between border-t border-white/5 pt-6">
+                        <div>
+                            <span class="text-gray-500 text-[10px] font-black uppercase block leading-none">Desde</span>
+                            <span class="text-3xl font-black text-orange-500 leading-none">$135 USD</span>
+                        </div>
+                        <a href="https://wa.me/18093526177" class="bg-white text-black px-6 py-3 rounded-xl font-black text-xs uppercase tracking-tighter hover:bg-orange-500 hover:text-white transition">Detalles</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="transporte" class="bg-orange-600 py-24 text-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <h2 class="marker-font text-5xl md:text-7xl mb-6">Transporte VIP <br><span class="text-slate-950 italic underline">Privado</span></h2>
+                <p class="text-xl font-bold mb-8 text-orange-100">Traslados desde el aeropuerto y entre hoteles. Confort y seguridad garantizada.</p>
+                <ul class="space-y-4 font-black uppercase text-xs tracking-widest mb-10">
+                    <li><i class="fas fa-check-circle mr-3"></i> Aire acondicionado Full</li>
+                    <li><i class="fas fa-check-circle mr-3"></i> Conductores certificados</li>
+                    <li><i class="fas fa-check-circle mr-3"></i> Disponibilidad 24/7</li>
+                    <li><i class="fas fa-check-circle mr-3"></i> Vehículos modernos</li>
+                </ul>
+                <a href="https://wa.me/18093526177" class="bg-slate-950 text-white px-10 py-5 rounded-2xl font-black text-lg shadow-2xl hover:bg-white hover:text-orange-600 transition-all uppercase italic">Cotizar Traslado</a>
+            </div>
+            <div class="relative reveal">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800" class="rounded-[3rem] shadow-3xl rotate-3 transform hover:rotate-0 transition duration-500 border-8 border-white/10" alt="Transporte Erick Steve">
+                <div class="absolute -bottom-6 -left-6 bg-white text-black p-6 rounded-2xl shadow-2xl">
+                    <p class="text-[10px] font-black uppercase">Más de</p>
+                    <p class="text-4xl font-black text-orange-600 tracking-tighter">500+</p>
+                    <p class="text-[10px] font-black uppercase leading-none">Traslados realizados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/18093526177" target="_blank" class="fixed bottom-10 right-10 z-[100] group">
+        <span class="absolute -top-12 left-1/2 -translate-x-1/2 bg-white text-black text-[10px] font-black px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition shadow-xl uppercase whitespace-nowrap">¿Necesitas ayuda?</span>
+        <div class="bg-green-500 text-white w-20 h-20 rounded-full flex items-center justify-center text-4xl shadow-3xl animate-bounce hover:scale-110 transition border-4 border-white">
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </a>
+
+    <footer id="contacto" class="bg-slate-950 pt-24 pb-12 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 mb-20">
+            <div>
+                <span class="marker-font text-3xl text-white mb-6 block">ERICK STEVE <span class="text-orange-500 italic">RD</span></span>
+                <p class="text-gray-500 text-sm leading-relaxed max-w-xs">La agencia líder en aventuras reales en República Dominicana. No solo vendemos tours, creamos recuerdos para toda la vida.</p>
+            </div>
+            <div>
+                <h4 class="font-black uppercase text-xs tracking-widest text-orange-500 mb-8 italic">Contacto Directo</h4>
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <i class="fas fa-phone-alt text-xl text-gray-500"></i>
+                        <span class="text-xl font-black">+1 809 352 6177</span>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <i class="fas fa-envelope text-xl text-gray-400"></i>
+                        <span class="text-sm font-bold">ericksteve10@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-black uppercase text-xs tracking-widest text-orange-500 mb-8 italic">Ubicación</h4>
+                <p class="text-gray-400 font-bold mb-4 uppercase text-xs tracking-widest"><i class="fas fa-map-marker-alt mr-2 text-orange-500"></i> Bávaro, Punta Cana, RD</p>
+                <div class="flex space-x-4 mt-8">
+                    <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-orange-500 transition"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center border-t border-white/5 pt-12">
+            <p class="text-[10px] font-black text-gray-600 uppercase tracking-[0.4em]">© 2026 Erick Steve Excursiones - Quisqueya lo tiene todo</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animación al hacer scroll
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Ejecutar al cargar
+    </script>
+</body>
+</html>

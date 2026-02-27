@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Steve Excursiones | Punta Cana & Bavaro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .hero-gradient { background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)); }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-900">
+
+    <nav class="fixed w-full z-50 glass shadow-sm px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <i class="fas fa-palmtree text-blue-600 text-2xl"></i>
+            <span class="text-2xl font-black tracking-tighter text-blue-800">ERICK STEVE RD</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-semibold uppercase text-sm">
+            <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+            <a href="#excursiones" class="hover:text-blue-600 transition">Excursiones</a>
+            <a href="#contacto" class="hover:text-blue-600 transition">Contáctanos</a>
+        </div>
+        <a href="tel:+18093526177" class="bg-blue-600 text-white font-bold px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-lg hidden md:inline-block">Llamar Ahora</a>
+    </nav>
+
+    <header id="inicio" class="relative min-h-screen flex items-center justify-center text-white overflow-hidden">
+        <video class="absolute inset-0 w-full h-full object-cover" autoplay loop muted playsinline poster="https://images.unsplash.com/photo-1544971587-b842c27f8e14?auto=format&fit=crop&q=80">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-tropical-beach-with-turquoise-water-and-palm-trees-4364-large.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative text-center px-4 animate-fade-in max-w-4xl mx-auto">
+            <h2 class="text-6xl md:text-8xl font-black mb-6 uppercase tracking-tighter leading-tight">Vive RD al <span class="text-yellow-400 italic">Máximo</span></h2>
+            <p class="text-xl md:text-2xl mb-10 font-medium text-gray-200">Excursiones en Catamarán, Isla Saona, Ballenas en Samaná y mucho más. Desde Punta Cana & Bavaro para el mundo.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="#excursiones" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-xl font-black text-xl shadow-2xl transition hover:-translate-y-1">Ver Catálogo</a>
+                <a href="https://wa.me/18093526177" class="bg-green-500 hover:bg-green-600 text-white px-10 py-4 rounded-xl font-black text-xl shadow-2xl transition hover:-translate-y-1"><i class="fab fa-whatsapp mr-2"></i>RESERVAR YA</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="excursiones" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl md:text-6xl font-black text-blue-900 mb-4 uppercase">Nuestras Experiencias</h3>
+            <p class="text-gray-500 text-lg font-medium">Fotos reales y aventuras garantizadas en todo República Dominicana.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Isla Saona">
+                    <span class="absolute top-4 left-4 bg-yellow-400 text-black px-4 py-1 rounded-full text-xs font-black uppercase">FOTOREAL</span>
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Isla Saona & Catamarán</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">Aguas cristalinas, almuerzo buffet y open bar en el paraíso de RD.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 5.0 <span class="text-gray-400 font-normal ml-2"> (1,400 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1534015694200-bc9048f72a91?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Ballenas">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-black uppercase">SÓLO FEBRERO</span>
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Ballenas en Samaná</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">Presencia el espectáculo natural más grande del Caribe en Samaná.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 4.9 <span class="text-gray-400 font-normal ml-2"> (820 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1553285991-4c74211f5097?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Caballos">
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Paseo a Caballos</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">Aventura por playas vírgenes y senderos tropicales en Punta Cana.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 4.8 <span class="text-gray-400 font-normal ml-2"> (510 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544971587-b842c27f8e14?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Isla Catalina">
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Isla Catalina & Snorkel</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">El mejor lugar para hacer snorkel y disfrutar de arrecifes reales.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 4.7 <span class="text-gray-400 font-normal ml-2"> (320 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1531707565851-93c683792f3b?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Buggies">
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Buggies & Aventuras</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">Rutas extremas en lodo, cuevas y playas salvajes.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 4.9 <span class="text-gray-400 font-normal ml-2"> (2,100 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden hover:scale-105 transition-all duration-300 group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" alt="Cultura">
+                </div>
+                <div class="p-8">
+                    <h4 class="font-black text-2xl mb-2 text-blue-900">Tour Cultural & Safari</h4>
+                    <p class="text-gray-600 leading-relaxed mb-4">Conoce las plantaciones de cacao, café y la esencia de nuestra isla.</p>
+                    <div class="flex items-center text-yellow-500 mb-6 font-bold">
+                        <i class="fas fa-star mr-1"></i> 4.9 <span class="text-gray-400 font-normal ml-2"> (440 Reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="https://wa.me/18093526177?text=Hola%20Erick,%20estoy%20en%20tu%20web%20y%20quiero%20reservar%20una%20excursión." 
+       target="_blank"
+       class="fixed bottom-8 right-8 bg-green-500 text-white w-20 h-20 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition-all z-[100] text-4xl animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer id="contacto" class="bg-blue-900 text-white py-20">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 text-center md:text-left">
+            <div>
+                <h4 class="text-4xl font-black mb-6 uppercase tracking-tight">Erick Steve Excursiones</h4>
+                <p class="text-blue-200 text-xl mb-8 font-light">Estamos localizados en <span class="font-bold text-white">Punta Cana / Bávaro</span>, República Dominicana. Tu mejor opción para tours seguros y reales.</p>
+                <div class="space-y-4">
+                    <p class="text-xl"><i class="fas fa-phone mr-3 text-yellow-400"></i> +1 809 352 6177</p>
+                    <p class="text-xl"><i class="fas fa-envelope mr-3 text-yellow-400"></i> ericksteve10@gmail.com</p>
+                    <p class="text-xl"><i class="fas fa-location-dot mr-3 text-yellow-400"></i> Bávaro, República Dominicana</p>
+                </div>
+            </div>
+            
+            <div class="bg-blue-800 p-10 rounded-3xl shadow-xl">
+                <h5 class="text-2xl font-black mb-4 uppercase">¿Buscas algo especial?</h5>
+                <p class="mb-8 text-blue-100 font-medium">Escríbenos directamente y te personalizamos tu aventura hoy mismo.</p>
+                <a href="mailto:ericksteve10@gmail.com" class="block bg-white text-blue-900 font-black py-4 rounded-xl text-xl hover:bg-gray-100 transition shadow-lg">Enviar Email</a>
+            </div>
+        </div>
+        <div class="mt-16 border-t border-blue-800 pt-8 text-center text-blue-400 font-medium">
+            <p>© 2026 Erick Steve Excursiones. Desarrollado con ❤️ para RD.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
